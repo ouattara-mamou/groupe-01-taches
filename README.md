@@ -1,5 +1,5 @@
 # groupe-01-taches
-Application Web de Gestion des Tâches
+Application web de gestion des taches
 
 Présentation
 
